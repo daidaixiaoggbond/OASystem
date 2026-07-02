@@ -1,0 +1,77 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password": "$2a$10$t35VcDmQxGZGQeTtN4Qale6AY3vG4pXlwWCMAPD6rT3zHhRexfPRq",
+      "role": "super_admin",
+      "group_name": "系统管理员"
+    },
+    {
+      "id": 2,
+      "username": "leader1",
+      "password": "$2a$10$jKB1ouTbOOMBrkfU4AIWMuIOpYMU0e1qvxQla2BGmhSJK7BFbbg.m",
+      "role": "leader",
+      "group_name": "技术组"
+    },
+    {
+      "id": 3,
+      "username": "member1",
+      "password": "$2a$10$qh2VUvhWUsAxhkiiICPV2.3mR.YXO1aLh809zkpwZA9NlWRvs0oBS",
+      "role": "member",
+      "group_name": "技术组"
+    },
+    {
+      "id": 4,
+      "username": "bid1",
+      "password": "$2a$10$VY9rR9.b1Zxquh91AqsdWuEok2pDGarGawKZei2RPlxE7lvbQKIFa",
+      "role": "bid_member",
+      "group_name": "标书组"
+    },
+    {
+      "id": 5,
+      "username": "bid2",
+      "password": "$2a$10$GOoSP3LFRei8F8ViLxgweuLtMi9d7wflRaQoSsONVtxh3leUTkGS.",
+      "role": "bid_member",
+      "group_name": "标书组"
+    },
+    {
+      "id": 6,
+      "username": "leader2",
+      "password": "$2a$10$Gncg/ohkMgQxau8TsI69DuyMLmuYitGhe15wekym8E6n5D8soPPE.",
+      "role": "leader",
+      "group_name": "市场组"
+    },
+    {
+      "id": 7,
+      "username": "member2",
+      "password": "$2a$10$RVDoo4lBdYSRYQi.XNnS0eEUmbM8DnSwzCrCphCr.0m9EbRcL9Khe",
+      "role": "member",
+      "group_name": "市场组"
+    }
+  ],
+  "files": [
+    {
+      "id": 1,
+      "filename": "1782368601368-971784582.xlsx",
+      "original_name": "十四天书重置版三大挑战赛+进阶武学+说书战攻略.xlsx",
+      "group_name": "系统管理员",
+      "uploaded_by": 1,
+      "uploaded_at": "2026-06-25T06:23:21.474Z",
+      "file_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "file_size": 11079605
+    },
+    {
+      "id": 2,
+      "filename": "1782368700786-913814695.pdf",
+      "original_name": "26417000000275206532.pdf",
+      "group_name": "全局文件",
+      "uploaded_by": 1,
+      "uploaded_at": "2026-06-25T06:25:00.788Z",
+      "file_type": "application/pdf",
+      "file_size": 61621
+    }
+  ],
+  "nextUserId": 8,
+  "nextFileId": 3
+}
